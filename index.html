@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Paola Reguera | AI Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "main-bg": "#111024",
+                        "card-bg": "#37355d",
+                        "accent-border": "#7260a8",
+                        "primary-lavender": "#c292fa",
+                        "pale-pink": "#ffd5f4",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            background-color: rgba(17, 16, 36, 0.85);
+        }
+        .project-card-glow:hover {
+            box-shadow: 0 0 25px rgba(194, 146, 250, 0.2);
+            border-color: #c292fa;
+        }
+        body {
+            background-color: #111024;
+            color: #ffffff;
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #c292fa 0%, #ffd5f4 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-text-shadow {
+            text-shadow: 0 2px 20px rgba(0, 0, 0, 0.8);
+        }
+    </style>
+</head>
+<body class="font-display transition-colors duration-300">
+<nav class="sticky top-0 z-50 border-b border-accent-border/30 glass-nav">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="bg-primary-lavender p-1.5 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-main-bg text-2xl font-bold">neurology</span>
+</div>
+<span class="text-xl font-bold tracking-tight text-white uppercase tracking-wider">Paola Reguera</span>
+</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-sm font-medium text-slate-300 hover:text-primary-lavender transition-colors" href="#">Home</a>
+<a class="text-sm font-medium text-slate-300 hover:text-primary-lavender transition-colors" href="#projects">Projects</a>
+<a class="text-sm font-medium text-slate-300 hover:text-primary-lavender transition-colors" href="#about">About Me</a>
+<a class="text-sm font-medium text-slate-300 hover:text-primary-lavender transition-colors" href="#contact">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<a class="hidden sm:flex items-center gap-2 bg-primary-lavender text-main-bg px-5 py-2.5 rounded-lg text-sm font-bold hover:brightness-110 transition-all shadow-md" href="#">
+<span class="material-symbols-outlined text-[20px]">description</span>
+                View Resume
+            </a>
+<div class="w-10 h-10 rounded-full border-2 border-primary-lavender/40 p-0.5 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center rounded-full" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDZj-uj-g0KlwA7aXUK5MilnnMKn_31PoK7Jw-HZfxzHoDYc4uqG5p1eawPSnFtDbk9EQWyHmdXqj3uQEYyV8F4bvSWZp9rxfAyhNOjs00To9_A3xyTYr2L4Rrka_gK_bHmAFD4hsQP3ijIPHe1gem-EJm7bQLO7ZgMYey-SGso_noZaRDuouwpS-D1G00cFsp3YCJ06KAg74O5PnB50Nz_j3Uh0f9wsfoK38h8Y5nhQkhoiNIhCxr-zhBUldHSkMz0C9cWuwEIxGVx')"></div>
+</div>
+</div>
+</div>
+</nav>
+<main class="relative">
+<section class="relative min-h-[90vh] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="w-full h-full bg-cover bg-center bg-no-repeat scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuASxLs6A49Xpt_VyVKsSDMkvi5--CAzTWJ71zu9iwGWbGSv1J4d2-7M8_adJhXAug5CgotW85hb2cVAUN_P6Bj5-P9rLMSGTfh-5ukDV-LBR0L3LrLfATNoHo3aAYwzLiZuHvh4pBghBkQ5S1TYnSRtiXG6arKwKBBy6IeN-3APQs1uMl2H8qvChtRorzYHJu30n93N5CLsFa4abOLErbsuYU2LpInjG4hIg7096zYqyRYfRO_Xh7itkjYrrDYXmRZ1yFFAGCVtFGiy')"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-main-bg via-main-bg/70 to-main-bg/20"></div>
+<div class="absolute inset-0 bg-main-bg/30"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-main-bg via-transparent to-main-bg/40"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-6 py-20 w-full">
+<div class="max-w-4xl">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-primary-lavender/20 border border-primary-lavender/40 backdrop-blur-md rounded-full w-fit mb-8">
+<span class="w-2 h-2 rounded-full bg-primary-lavender animate-pulse"></span>
+<span class="text-xs font-bold text-primary-lavender uppercase tracking-widest">Available for Collaborations</span>
+</div>
+<h1 class="text-6xl md:text-9xl font-black leading-[1] tracking-tight text-white mb-6 hero-text-shadow">
+                    Shaping <br/>Intelligence: <br/>
+<span class="text-gradient italic">AI Innovator</span>
+</h1>
+<p class="text-xl md:text-3xl text-slate-100 max-w-2xl leading-relaxed mb-10 hero-text-shadow font-medium">
+                    Bridging Communication and Artificial Intelligence to build intuitive, high-impact autonomous systems.
+                </p>
+<div class="flex flex-wrap gap-5">
+<a class="bg-primary-lavender text-main-bg px-8 py-4 rounded-xl font-bold flex items-center gap-2 hover:translate-y-[-2px] transition-all shadow-xl shadow-primary-lavender/20" href="#projects">
+                        View Projects
+                        <span class="material-symbols-outlined">arrow_downward</span>
+</a>
+<a class="bg-white/10 backdrop-blur-md text-white px-8 py-4 rounded-xl font-bold border border-white/20 hover:bg-white/20 transition-all" href="#contact">
+                        Get in Touch
+                    </a>
+</div>
+</div>
+</div>
+</section>
+<div class="max-w-7xl mx-auto px-6">
+<div class="border-y border-accent-border/20 py-12">
+<h3 class="text-center text-xs font-bold text-pale-pink/60 uppercase tracking-[0.3em] mb-8">Technical Stack</h3>
+<div class="flex flex-wrap justify-center gap-4 px-4">
+<div class="flex h-10 items-center gap-x-3 rounded-lg bg-card-bg px-5 border border-accent-border/30 hover:border-primary-lavender transition-colors cursor-default">
+<p class="text-sm font-semibold text-slate-200">Machine Learning</p>
+</div>
+<div class="flex h-10 items-center gap-x-3 rounded-lg bg-card-bg px-5 border border-accent-border/30 hover:border-primary-lavender transition-colors cursor-default">
+<p class="text-sm font-semibold text-primary-lavender">Python</p>
+</div>
+<div class="flex h-10 items-center gap-x-3 rounded-lg bg-card-bg px-5 border border-accent-border/30 hover:border-primary-lavender transition-colors cursor-default">
+<p class="text-sm font-semibold text-slate-200">SQL</p>
+</div>
+<div class="flex h-10 items-center gap-x-3 rounded-lg bg-card-bg px-5 border border-accent-border/30 hover:border-primary-lavender transition-colors cursor-default">
+<p class="text-sm font-semibold text-primary-lavender">Git</p>
+</div>
+<div class="flex h-10 items-center gap-x-3 rounded-lg bg-card-bg px-5 border border-accent-border/30 hover:border-primary-lavender transition-colors cursor-default">
+<p class="text-sm font-semibold text-slate-200">SEO</p>
+</div>
+<div class="flex h-10 items-center gap-x-3 rounded-lg bg-card-bg px-5 border border-accent-border/30 hover:border-primary-lavender transition-colors cursor-default">
+<p class="text-sm font-semibold text-slate-200">Docker</p>
+</div>
+<div class="flex h-10 items-center gap-x-3 rounded-lg bg-card-bg px-5 border border-accent-border/30 hover:border-primary-lavender transition-colors cursor-default">
+<p class="text-sm font-semibold text-slate-200">NLP</p>
+</div>
+</div>
+</div>
+<section class="pt-24" id="projects">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+<div>
+<h2 class="text-4xl font-bold tracking-tight mb-2 text-white">Featured AI Projects</h2>
+<p class="text-pale-pink/70">Academic and independent research implementations.</p>
+</div>
+<div class="flex gap-2">
+<button class="p-2 border border-accent-border/40 rounded-lg hover:bg-card-bg text-primary-lavender transition-colors">
+<span class="material-symbols-outlined">filter_list</span>
+</button>
+<button class="bg-primary-lavender/10 text-primary-lavender border border-primary-lavender/20 px-4 py-2 rounded-lg text-sm font-bold hover:bg-primary-lavender/20">
+                        See All Projects
+                    </button>
+</div>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="group flex flex-col bg-card-bg rounded-2xl overflow-hidden border border-accent-border/30 transition-all project-card-glow">
+<div class="relative h-56 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAeZqIyIxuZkF-4lmvPfqIXpd0H6BdYKQiOqoeFUxwHYMmo6ooTAjMGOqMt2sbkATgwkot4q_1NOLEBUbCYCCgXj7lbpWqwWvrbYDRKjoelSYlWfsPb447VSPEmvPq1Wdg-LOcU2iW9wAfcJtlAQi5SJGScIqGYWFYfFYXXoEDLKKYeY1sE5onRq1c_DZIRcfx6AKcbHgxxKCso4aXKP4j1fmR8rkHZEJuxxTi07w9FUP3BylAYS0d54ZkYviRxpvzjs9gP8e-uZ-4M')"></div>
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 bg-main-bg/70 backdrop-blur-md text-primary-lavender text-[10px] font-bold rounded-full uppercase tracking-widest border border-primary-lavender/30">Computer Vision</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<h3 class="text-xl font-bold mb-3 text-white group-hover:text-primary-lavender transition-colors">Autonomous Nav-Agent</h3>
+<p class="text-slate-300 text-sm mb-6 leading-relaxed">
+                            Deep Reinforcement Learning model for indoor robot navigation using LiDAR and visual odometry integration.
+                        </p>
+<div class="mt-auto">
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="text-[11px] font-bold text-pale-pink/60">#PyTorch</span>
+<span class="text-[11px] font-bold text-pale-pink/60">#ROS2</span>
+<span class="text-[11px] font-bold text-pale-pink/60">#RL</span>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-accent-border/20">
+<a class="flex items-center gap-2 text-sm font-bold text-primary-lavender hover:text-pale-pink transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">terminal</span>
+                                    GitHub
+                                </a>
+<a class="p-2 text-slate-400 hover:text-primary-lavender transition-colors" href="#">
+<span class="material-symbols-outlined">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="group flex flex-col bg-card-bg rounded-2xl overflow-hidden border border-accent-border/30 transition-all project-card-glow">
+<div class="relative h-56 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCpz9DZ2P_mks2hfZNb94xJAsqCNqd1dj4WJmn7-UWlY5aT_QzAFfwt89zjDwpA-fvlJFlSnUFr2frQry2lCYSylcIvsXSAFqu9HcUZg330wYC_K21Jll_cB0Kl6377CSs5Rt7bCvpqIYaF6DXQ8cMfCYVolW4ND1ZnU7Q8hN8Jyl9iKYXPq5-K_mRCTQjtOymWctl82Nat5U5SM67qmV4PkuLcEtVkOsazDeF_Whf8R03sRjrQTRHao34cqHMn3HEO1m268e1dCeRo')"></div>
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 bg-main-bg/70 backdrop-blur-md text-primary-lavender text-[10px] font-bold rounded-full uppercase tracking-widest border border-primary-lavender/30">NLP</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<h3 class="text-xl font-bold mb-3 text-white group-hover:text-primary-lavender transition-colors">Sentiment Graph-Net</h3>
+<p class="text-slate-300 text-sm mb-6 leading-relaxed">
+                            A Graph Neural Network implementation for detecting multi-faceted sentiment in complex financial documents.
+                        </p>
+<div class="mt-auto">
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="text-[11px] font-bold text-pale-pink/60">#HuggingFace</span>
+<span class="text-[11px] font-bold text-pale-pink/60">#NLP</span>
+<span class="text-[11px] font-bold text-pale-pink/60">#Python</span>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-accent-border/20">
+<a class="flex items-center gap-2 text-sm font-bold text-primary-lavender hover:text-pale-pink transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">terminal</span>
+                                    GitHub
+                                </a>
+<a class="p-2 text-slate-400 hover:text-primary-lavender transition-colors" href="#">
+<span class="material-symbols-outlined">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="group flex flex-col bg-card-bg rounded-2xl overflow-hidden border border-accent-border/30 transition-all project-card-glow">
+<div class="relative h-56 overflow-hidden">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-105" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDTdLiY8A3WJp2-P5vrsOLdMjQG9yOkd0xccUY0qCuFZYuAOus2kyXv0xFXv1W0z1NdpLypGwiT3NzQ6oDsnuPTqM4XM15aG4V4mZlGpcxZj2wGJfCafFQcpMvFpPLVaCyTu-jj49pemGJ0EMxbXcfNtkJjYCfRWX2tyrLSwSUiZCiZ_mr3-WXXTA7BTXxF4EuthyUh4YrxPLOY3xLyJaH6fiJNn3A_Jb4bkh6sY_HhyIZzAhw9CFNxA4railvI-3kRpfRrVoEDfqfA')"></div>
+<div class="absolute top-4 left-4">
+<span class="px-3 py-1 bg-main-bg/70 backdrop-blur-md text-primary-lavender text-[10px] font-bold rounded-full uppercase tracking-widest border border-primary-lavender/30">Generative AI</span>
+</div>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<h3 class="text-xl font-bold mb-3 text-white group-hover:text-primary-lavender transition-colors">Neural Style Transfer 4K</h3>
+<p class="text-slate-300 text-sm mb-6 leading-relaxed">
+                            Optimized VGG-19 architecture for real-time high-resolution video style transfer using TensorRT.
+                        </p>
+<div class="mt-auto">
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="text-[11px] font-bold text-pale-pink/60">#TensorRT</span>
+<span class="text-[11px] font-bold text-pale-pink/60">#OpenCV</span>
+<span class="text-[11px] font-bold text-pale-pink/60">#CNN</span>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-accent-border/20">
+<a class="flex items-center gap-2 text-sm font-bold text-primary-lavender hover:text-pale-pink transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">terminal</span>
+                                    GitHub
+                                </a>
+<a class="p-2 text-slate-400 hover:text-primary-lavender transition-colors" href="#">
+<span class="material-symbols-outlined">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="pt-32" id="about">
+<div class="bg-card-bg rounded-3xl p-8 md:p-12 border border-accent-border/30 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary-lavender/5 blur-[100px] rounded-full -mr-20 -mt-20"></div>
+<div class="grid lg:grid-cols-12 gap-12 relative z-10">
+<div class="lg:col-span-4 flex flex-col items-center lg:items-start">
+<div class="w-64 h-80 rounded-2xl border-2 border-primary-lavender/30 overflow-hidden shadow-2xl mb-8 group">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDZj-uj-g0KlwA7aXUK5MilnnMKn_31PoK7Jw-HZfxzHoDYc4uqG5p1eawPSnFtDbk9EQWyHmdXqj3uQEYyV8F4bvSWZp9rxfAyhNOjs00To9_A3xyTYr2L4Rrka_gK_bHmAFD4hsQP3ijIPHe1gem-EJm7bQLO7ZgMYey-SGso_noZaRDuouwpS-D1G00cFsp3YCJ06KAg74O5PnB50Nz_j3Uh0f9wsfoK38h8Y5nhQkhoiNIhCxr-zhBUldHSkMz0C9cWuwEIxGVx')"></div>
+</div>
+<h2 class="text-4xl font-bold text-white mb-2">Paola Reguera</h2>
+<p class="text-primary-lavender font-semibold text-lg mb-6">AI Master's Student &amp; Comm Specialist</p>
+<div class="w-full space-y-4 pt-6 border-t border-accent-border/20">
+<div class="flex items-center gap-3 text-slate-300">
+<span class="material-symbols-outlined text-primary-lavender">language</span>
+<div class="text-sm">
+<p class="font-bold">Multilingual</p>
+<p class="text-xs opacity-70 text-pale-pink">Spanish (Native), English (B2), Portuguese</p>
+</div>
+</div>
+<div class="flex items-center gap-3 text-slate-300">
+<span class="material-symbols-outlined text-primary-lavender">location_on</span>
+<div class="text-sm">
+<p class="font-bold">Location</p>
+<p class="text-xs opacity-70 text-pale-pink">Valencia, Spain</p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-8 space-y-10">
+<div>
+<h3 class="text-2xl font-bold text-white mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-lavender">history_edu</span>
+                                About Me
+                            </h3>
+<p class="text-slate-300 leading-relaxed text-lg">
+                                I am currently a Master's student in Artificial Intelligence at <b>EDEM</b>, specializing in the intersection of data-driven intelligence and strategic communication. With a background in <b>Communication and PR from ESIC Business &amp; Marketing School</b>, I bring a unique perspective to AI—combining technical prowess with the ability to translate complex systems into human-centric value.
+                            </p>
+</div>
+<div class="grid md:grid-cols-2 gap-8">
+<div class="space-y-6">
+<h4 class="text-lg font-bold text-white border-b border-accent-border/20 pb-2">Experience</h4>
+<div class="space-y-4">
+<div>
+<p class="text-xs text-primary-lavender font-bold">2023 - 2025</p>
+<h5 class="font-bold text-white">Communication &amp; Marketing Tech</h5>
+<p class="text-xs text-pale-pink/70">Sequoia Pro</p>
+</div>
+<div>
+<p class="text-xs text-primary-lavender font-bold">2023</p>
+<h5 class="font-bold text-white">Account Executive</h5>
+<p class="text-xs text-pale-pink/70">Somos Voga Agencia</p>
+</div>
+<div>
+<p class="text-xs text-primary-lavender font-bold">2021</p>
+<h5 class="font-bold text-white">SEO Content Creator</h5>
+<p class="text-xs text-pale-pink/70">Comunicare Agencia</p>
+</div>
+</div>
+</div>
+<div class="space-y-6">
+<h4 class="text-lg font-bold text-white border-b border-accent-border/20 pb-2">Specialized Skills</h4>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-main-bg/50 border border-accent-border/40 rounded-full text-xs font-bold text-white">Machine Learning</span>
+<span class="px-3 py-1 bg-main-bg/50 border border-accent-border/40 rounded-full text-xs font-bold text-white">Python</span>
+<span class="px-3 py-1 bg-main-bg/50 border border-accent-border/40 rounded-full text-xs font-bold text-white">SQL</span>
+<span class="px-3 py-1 bg-main-bg/50 border border-accent-border/40 rounded-full text-xs font-bold text-white">Git</span>
+<span class="px-3 py-1 bg-main-bg/50 border border-accent-border/40 rounded-full text-xs font-bold text-white">Docker</span>
+<span class="px-3 py-1 bg-main-bg/50 border border-accent-border/40 rounded-full text-xs font-bold text-white">Content Strategy</span>
+<span class="px-3 py-1 bg-main-bg/50 border border-accent-border/40 rounded-full text-xs font-bold text-white">Marketing Analytics</span>
+</div>
+<div class="pt-4">
+<h4 class="text-lg font-bold text-white border-b border-accent-border/20 pb-2 mb-4">Education</h4>
+<div class="space-y-3">
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-primary-lavender text-sm">school</span>
+<div>
+<p class="text-sm font-bold text-white">Master en Inteligencia Artificial</p>
+<p class="text-xs text-pale-pink/60">EDEM Escuela de Empresarios</p>
+</div>
+</div>
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-primary-lavender text-sm">school</span>
+<div>
+<p class="text-sm font-bold text-white">Grado en Comunicación y RRPP</p>
+<p class="text-xs text-pale-pink/60">ESIC Business &amp; Marketing School</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="pt-32 pb-12" id="contact">
+<div class="max-w-2xl mx-auto text-center">
+<h2 class="text-4xl font-bold mb-4 tracking-tight text-white">Let's Build the Future</h2>
+<p class="text-slate-300 mb-10 text-lg">
+                    Always open to discussing AI ethics, career opportunities, or potential collaborations at the intersection of AI and Communication.
+                </p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+<a class="flex items-center gap-3 px-8 py-4 bg-card-bg border border-accent-border/40 rounded-xl font-bold text-white hover:border-primary-lavender transition-colors" href="mailto:paoreguer21@gmail.com">
+<span class="material-symbols-outlined text-primary-lavender">mail</span>
+                        paoreguer21@gmail.com
+                    </a>
+<div class="flex items-center gap-4">
+<a class="w-12 h-12 flex items-center justify-center rounded-xl bg-card-bg border border-accent-border/40 text-primary-lavender hover:bg-accent-border/30 transition-colors" href="https://linkedin.com/in/paola-reguera/" target="_blank">
+<span class="material-symbols-outlined">link</span>
+</a>
+<a class="w-12 h-12 flex items-center justify-center rounded-xl bg-card-bg border border-accent-border/40 text-primary-lavender hover:bg-accent-border/30 transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">code</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<footer class="border-t border-accent-border/20 py-12">
+<div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+<div class="text-slate-500 text-sm">
+            © 2024 Paola Reguera Portfolio. Built with Space Grotesk.
+        </div>
+<div class="flex items-center gap-8">
+<a class="text-xs font-bold uppercase tracking-widest text-slate-500 hover:text-primary-lavender transition-colors" href="https://linkedin.com/in/paola-reguera/">LinkedIn</a>
+<a class="text-xs font-bold uppercase tracking-widest text-slate-500 hover:text-primary-lavender transition-colors" href="#">GitHub</a>
+<a class="text-xs font-bold uppercase tracking-widest text-slate-500 hover:text-primary-lavender transition-colors" href="#">Contact</a>
+</div>
+</div>
+</footer>
+
+</body></html>
